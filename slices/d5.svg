@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="70" viewBox="0 0 176 70">
-  <rect width="176" height="70" fill="#0D1117"/>
-  <line x1="0" y1="0.5" x2="176" y2="0.5" stroke="#21262D" stroke-width="1"/>
-  <line x1="0" y1="69.5" x2="176" y2="69.5" stroke="#21262D" stroke-width="1"/>
-  <rect x="14" y="0" width="12" height="1" fill="#B82038" opacity="0.65"/>
-  <line x1="0.5" y1="14" x2="0.5" y2="56" stroke="#1B2028" stroke-width="1"/>
-  <text x="14" y="21" fill="#B82038" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">05</text>
-  <text x="14" y="40" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">kokskatzen</text>
-  <text x="14" y="56" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">webgl · web</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="64" viewBox="0 0 156 64">
+  <line x1="0" y1="0.5" x2="156" y2="0.5" stroke="rgba(240,246,252,0.12)" stroke-width="1"/>
+  <line x1="0" y1="63.5" x2="156" y2="63.5" stroke="rgba(240,246,252,0.12)" stroke-width="1"/>
+  <rect x="12" y="0" width="10" height="1" fill="#C4223C" opacity="0.65"/>
+  <line x1="0.5" y1="13" x2="0.5" y2="51" stroke="rgba(240,246,252,0.08)" stroke-width="1"/>
+  <text x="12" y="19" fill="#C4223C" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2">05</text>
+  <text x="12" y="37" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">kokskatzen</text>
+  <text x="12" y="52" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">webgl · web</text>
 </svg>

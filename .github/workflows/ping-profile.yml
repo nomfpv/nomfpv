@@ -1,0 +1,39 @@
+name: ping-profile
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  ping:
+    if: github.event.issue.title == 'ping'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record visitor ping
+        env:
+          ACTOR: ${{ github.event.issue.user.login }}
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import datetime, os, re
+          actor = os.environ["ACTOR"]
+          ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          with open("README.md", "r", encoding="utf-8") as f:
+              txt = f.read()
+          new_block = f"<!-- PING_LOG_START -->\n<sub>last ping: <a href=\"https://github.com/{actor}\">@{actor}</a> · {ts}</sub>\n<!-- PING_LOG_END -->"
+          txt = re.sub(r"<!-- PING_LOG_START -->.*?<!-- PING_LOG_END -->", new_block, txt, flags=re.S)
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(txt)
+          PY
+          git config user.name "nomfpv"
+          git config user.email "nomfpv@users.noreply.github.com"
+          git add README.md
+          git commit -m "ping: $ACTOR" || exit 0
+          git push
+          gh issue close "$ISSUE_NUM" --comment "logged."
