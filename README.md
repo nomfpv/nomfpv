@@ -6,16 +6,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <samp>c · rust · reverse engineering</samp>
-</p>
+$$\mathfrak{nom} \;\cdot\; \texttt{c / rust / reverse engineering}$$
 
-<p align="center">
-  <samp>
-    <a href="https://github.com/nomfpv/leaf-filemanager">leaf-filemanager</a> ·
-    <a href="https://github.com/nomfpv/OpenDJI">OpenDJI</a> ·
-    <a href="https://github.com/nomfpv/lightguard">lightguard</a> ·
-    <a href="https://github.com/nomfpv/larp-amd">larp-amd</a> ·
-    <a href="https://kokskatzen.de">kokskatzen.de</a>
-  </samp>
-</p>
+<p align="center"><a href="https://github.com/nomfpv/leaf-filemanager"><picture><source media="(prefers-color-scheme: dark)" srcset="slices/d1.svg"><source media="(prefers-color-scheme: light)" srcset="slices/l1.svg"><img alt="leaf-filemanager" src="slices/d1.svg" width="176"></picture></a><a href="https://github.com/nomfpv/OpenDJI"><picture><source media="(prefers-color-scheme: dark)" srcset="slices/d2.svg"><source media="(prefers-color-scheme: light)" srcset="slices/l2.svg"><img alt="OpenDJI" src="slices/d2.svg" width="176"></picture></a><a href="https://github.com/nomfpv/lightguard"><picture><source media="(prefers-color-scheme: dark)" srcset="slices/d3.svg"><source media="(prefers-color-scheme: light)" srcset="slices/l3.svg"><img alt="lightguard" src="slices/d3.svg" width="176"></picture></a><a href="https://github.com/nomfpv/larp-amd"><picture><source media="(prefers-color-scheme: dark)" srcset="slices/d4.svg"><source media="(prefers-color-scheme: light)" srcset="slices/l4.svg"><img alt="larp-amd" src="slices/d4.svg" width="176"></picture></a><a href="https://kokskatzen.de"><picture><source media="(prefers-color-scheme: dark)" srcset="slices/d5.svg"><source media="(prefers-color-scheme: light)" srcset="slices/l5.svg"><img alt="kokskatzen.de" src="slices/d5.svg" width="176"></picture></a></p>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="70" viewBox="0 0 176 70">
+  <rect width="176" height="70" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="176" y2="0.5" stroke="#D0D7DE" stroke-width="1"/>
+  <line x1="0" y1="69.5" x2="176" y2="69.5" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="14" y="0" width="12" height="1" fill="#9B1C31" opacity="0.65"/>
+  <line x1="0.5" y1="14" x2="0.5" y2="56" stroke="#E5E9EE" stroke-width="1"/>
+  <text x="14" y="21" fill="#9B1C31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">05</text>
+  <text x="14" y="40" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">kokskatzen</text>
+  <text x="14" y="56" fill="#656D76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">webgl · web</text>
+</svg>
