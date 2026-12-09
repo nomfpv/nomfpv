@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="64" viewBox="0 0 156 64">
-  <line x1="0" y1="0.5" x2="156" y2="0.5" stroke="rgba(31,35,40,0.16)" stroke-width="1"/>
-  <line x1="0" y1="63.5" x2="156" y2="63.5" stroke="rgba(31,35,40,0.16)" stroke-width="1"/>
-  <rect x="12" y="0" width="10" height="1" fill="#9B1C31" opacity="0.65"/>
-  <line x1="0.5" y1="13" x2="0.5" y2="51" stroke="rgba(31,35,40,0.10)" stroke-width="1"/>
-  <text x="12" y="19" fill="#9B1C31" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.2">04</text>
-  <text x="12" y="37" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">larp-amd</text>
-  <text x="12" y="52" fill="#656D76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">c++ · d3d12</text>
-</svg>
